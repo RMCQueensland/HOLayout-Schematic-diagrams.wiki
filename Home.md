@@ -1,1 +1,1 @@
-Welcome to the HO Layout-Schematic-diagrams wiki! In this repository all the layout electrical schematics will be listed. They can be cloned to you local computer and opened using their respective apps. .dsn- tinycad.sch - Eagle. A brief description of each file will be kept here.  
+Welcome to the HO Layout-Schematic-diagrams wiki! In this repository all the layout electrical schematics will be listed. They can be cloned to you local computer and opened using their respective apps.  .dsn- tinycad.sch - Eagle. A brief description of each file will be kept here.  
