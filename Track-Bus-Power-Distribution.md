@@ -1,1 +1,1 @@
-Both Deck Track Bus Power Distribution Rev 0.dsn - Initial track bus distribution prior to the power supply modifications.
+Lower Deck Control Box Rev 0.dsn - Orig drawing of Power Distribution box after power modifications.<br/> Both Deck Track Bus Power Distribution Rev 0.dsn - Initial track bus distribution prior to the power supply modifications.
