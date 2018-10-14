@@ -1,4 +1,8 @@
-Lower Deck Control Box Rev 0.dsn - Lower Deck Power Distribution box.
+NOTE: A files with .dsn can be opened with Tinycad which is a free app from www.tinycad.net/ Downloadable via sourceforge.net
+
+Lower Deck Control Box Rev 0.dsn - Lower deck power distribution box.
+
+Upper Deck Control Box Rev 0.dsn - Upper deck power distribution box
 
 Both Deck Track Bus Power Distribution Rev 0.dsn - Initial track bus distribution prior to the power supply modifications.
 
