@@ -8,7 +8,7 @@ Low Voltage Power Distribution.dsn - 12V & 5V DC power distribution for lighting
 
 Lower Deck Control Box.dsn - Lower deck power distribution box.
 
-Lower Deck 16mm Power District Cabline.dsn - 16mm track bus power cabling
+Lower Deck 16mm Power District Cabling.dsn - 16mm track bus power cabling
 
 Lower Deck 16mm Track Buss Distribution.dsn - 16mm distribution to each buss section
 
